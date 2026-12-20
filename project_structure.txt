@@ -1,0 +1,107 @@
+﻿RAGNEXUS-AI/
+│
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── .streamlit/
+│   └── config.toml
+├── assets/
+│   ├── chat_page.png
+│   ├── Document-ingestion-workflow.png
+│   ├── Dynamic-Knowledge-Graph-workflow.png
+│   ├── Evaluation_Dashboard_1.png
+│   ├── Evaluation_Dashboard_2.png
+│   ├── Evaluation_Dashboard_3.png
+│   ├── Main_application_workflow_frontend_to_backend.png
+│   ├── Monitoring_page_1.png
+│   ├── Monitoring_page_2.png
+│   ├── Monitoring_page_3.png
+│   ├── Question-answering-workflow.png
+│   └── relevant-knowledge-graph.png
+├── backend/
+│   ├── __init__.py
+│   ├── chat_eval_calc.py
+│   ├── cleanup.py
+│   ├── cleanup_queue.py
+│   ├── cleanup_worker.py
+│   ├── config.py
+│   ├── corpus_coordinator.py
+│   ├── errors.py
+│   ├── evaluation.py
+│   ├── evaluation_helpers.py
+│   ├── graph.py
+│   ├── graph_extraction.py
+│   ├── graph_helpers.py
+│   ├── graph_validation.py
+│   ├── ingestion.py
+│   ├── keyword_store.py
+│   ├── llm_utils.py
+│   ├── neo4j.py
+│   ├── nodes.py
+│   ├── prompts.py
+│   ├── redis_client.py
+│   ├── retrieval_fusion.py
+│   ├── retriever.py
+│   ├── semantic_cache.py
+│   ├── session_cache.py
+│   ├── session_lifecycle.py
+│   ├── session_manager.py
+│   ├── state.py
+│   └── vector_persistence.py
+├── frontend/
+│   ├── __init__.py
+│   ├── chat.py
+│   ├── chat_evaluation.py
+│   ├── evaluation_dashboard.py
+│   ├── evaluation_dashboard_helpers.py
+│   ├── graph_visualization.py
+│   ├── monitoring.py
+│   └── monitoring_evaluation.py
+├── tests/
+│   ├── __init__.py
+│   ├── benchmark_embeddings.py
+│   ├── fakes.py
+│   ├── test_app.py
+│   ├── test_chat.py
+│   ├── test_chat_evaluation.py
+│   ├── test_cleanup.py
+│   ├── test_cleanup_queue.py
+│   ├── test_cleanup_worker.py
+│   ├── test_config.py
+│   ├── test_corpus_coordinator.py
+│   ├── test_evaluation.py
+│   ├── test_evaluation_dashboard_helpers.py
+│   ├── test_evaluation_helpers.py
+│   ├── test_graph.py
+│   ├── test_graph_relationship_directions.py
+│   ├── test_graph_validation.py
+│   ├── test_graph_visualization.py
+│   ├── test_ingestion.py
+│   ├── test_keyword_store_generations.py
+│   ├── test_llm_utils.py
+│   ├── test_neo4j.py
+│   ├── test_neo4j_properties.py
+│   ├── test_nodes.py
+│   ├── test_nodes_graph_extraction.py
+│   ├── test_prompts.py
+│   ├── test_redis.py
+│   ├── test_retriever.py
+│   ├── test_retriever_generations.py
+│   ├── test_semantic_cache.py
+│   ├── test_session_cache.py
+│   ├── test_session_lifecycle.py
+│   └── test_session_manager.py
+├── .coverage
+├── .dockerignore
+├── .env
+├── .env.example
+├── .gitignore
+├── .python-version
+├── app.py
+├── docker-compose.yml
+├── Dockerfile
+├── main.py
+├── pyproject.toml
+├── README.md
+├── requirements.txt
+└── uv.lock

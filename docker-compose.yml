@@ -1,0 +1,60 @@
+
+# ==========================================
+# RAGNEXUS AI - Docker Compose
+# ==========================================
+
+services:
+  ragnexus-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: ragnexus-ai:latest
+    container_name: ragnexus-ai
+
+    ports:
+      - "8501:8501"
+
+    env_file:
+      - .env
+
+    restart: unless-stopped
+
+    init: true
+
+    security_opt:
+      - no-new-privileges:true
+
+    volumes:
+      # Persistent application session data
+      - ragnexus-data:/app/.data
+
+      # Persistent Hugging Face model cache
+      - huggingface-cache:/home/appuser/.cache/huggingface
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+# ==========================================
+# Persistent volumes
+# ==========================================
+volumes:
+  ragnexus-data:
+    name: ragnexus-data
+
+  huggingface-cache:
+    name: ragnexus-huggingface-cache

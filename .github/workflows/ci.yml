@@ -1,0 +1,62 @@
+
+name: RAGNEXUS AI - CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+  pull_request:
+    branches:
+      - main
+      - master
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Run Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      # Checkout repository
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Set up Python
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Set up uv
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+
+      # Install dependencies
+      - name: Install dependencies
+        run: uv sync --frozen --all-groups
+
+      # Validate dependencies
+      - name: Check dependencies
+        run: uv pip check
+
+      # Run Pylint
+      - name: Run Pylint
+        run: uv run --frozen pylint backend frontend app.py
+
+      # Run test suite
+      - name: Run pytest
+        run: uv run --frozen pytest -v

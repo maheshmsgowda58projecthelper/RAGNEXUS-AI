@@ -1,0 +1,116 @@
+
+# ==========================================
+# Git and GitHub
+# ==========================================
+.git/
+.gitignore
+.gitattributes
+.github/
+
+# ==========================================
+# Python Cache and Bytecode
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+RAGNEXUS-AI-VENV/
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ==========================================
+# IDE and Operating System
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Python Testing and Coverage
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+tests/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+pytestdebug.log/
+
+# ==========================================
+# Local Data and Uploaded Documents
+# ==========================================
+.data/
+data/
+uploads/
+
+# ==========================================
+# Vector Stores and Generated Indexes
+# ==========================================
+faiss_index/
+vector_store/
+chroma_db/
+*.faiss
+*.pkl
+
+# ==========================================
+# Local Databases
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-journal
+
+# ==========================================
+# Model and Application Caches
+# ==========================================
+.cache/
+huggingface_cache/
+hf_cache/
+huggingface/
+transformers_cache/
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# ==========================================
+# Build and Distribution Artifacts
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/

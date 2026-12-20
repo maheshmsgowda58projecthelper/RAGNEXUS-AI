@@ -1,0 +1,138 @@
+﻿
+# ==========================================
+# Python Cache and Bytecode
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# ==========================================
+# Python Testing and Coverage
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytestdebug.log/
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+RAGNEXUS-AI-VENV/
+
+# ==========================================
+# Secrets and Environment Variables
+# ==========================================
+.env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+
+# ==========================================
+# IDE and Editor Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# Uploaded Files and Generated Data
+# ==========================================
+.data/
+uploads/
+data/
+
+# ==========================================
+# Vector Stores and Search Indexes
+# ==========================================
+faiss_index/
+vector_store/
+chroma_db/
+
+# Generated FAISS index files
+index.faiss
+index.pkl
+index_id_map.pkl
+
+# ==========================================
+# Local Databases
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-journal
+
+# ==========================================
+# Model and Application Cache
+# ==========================================
+.cache/
+huggingface_cache/
+hf_cache/
+huggingface/
+transformers_cache/
+
+# ==========================================
+# Streamlit
+# ==========================================
+.streamlit/cache/
+
+# ==========================================
+# Build and Distribution
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# ==========================================
+# Temporary and Backup Files
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Docker and Local Development Overrides
+# ==========================================
+docker-compose.override.yml
