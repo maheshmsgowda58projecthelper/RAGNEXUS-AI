@@ -1,4 +1,3 @@
-
 # ==========================================
 # RAGNEXUS AI - Docker Compose
 # ==========================================
@@ -9,14 +8,15 @@ services:
       context: .
       dockerfile: Dockerfile
 
-    image: ragnexus-ai:latest
+    image: maheshmsgowda58/ragnexus-ai:latest
     container_name: ragnexus-ai
 
     ports:
       - "8501:8501"
 
     env_file:
-      - .env
+      - path: .env
+        required: true
 
     restart: unless-stopped
 

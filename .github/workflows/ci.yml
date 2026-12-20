@@ -32,6 +32,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Create test environment configuration
+      - name: Set up environment
+        run: cp .env.example .env
+
       # Set up Python
       - name: Set up Python
         uses: actions/setup-python@v5
