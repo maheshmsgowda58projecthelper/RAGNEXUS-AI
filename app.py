@@ -341,6 +341,18 @@ def render_application():
         """
     )
 
+    st.info(
+        """
+        **⚠️Demo Application Notice⚠️**
+
+        RAGNEXUS AI is currently hosted for demonstration and evaluation
+        purposes. For the best experience, please upload small PDF documents.
+
+        Large documents may take longer to process and consume additional
+        computing resources. Thank you for trying RAGNEXUS AI!
+        """
+    )
+
     try:
         services = initialize_application()
 
