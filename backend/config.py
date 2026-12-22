@@ -104,8 +104,8 @@ class Settings(BaseSettings):
     # Retrieval and document processing
     # ==========================================
     retrieval_top_k: int = Field(default=5, ge=1)
-    chunk_size: int = Field(default=800, ge=100)
-    chunk_overlap: int = Field(default=150, ge=0)
+    chunk_size: int = Field(default=700, ge=100)
+    chunk_overlap: int = Field(default=120, ge=0)
 
     # ==========================================
     # Session lifecycle
