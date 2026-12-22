@@ -33,8 +33,8 @@ def test_settings_load_valid_configuration(configuration_data):
     assert settings.neo4j_username == "test-user"
     assert settings.neo4j_database == "neo4j"
     assert settings.redis_key_prefix == "selfrag"
-    assert settings.chunk_size == 800
-    assert settings.chunk_overlap == 150
+    assert settings.chunk_size == 700
+    assert settings.chunk_overlap == 120
 
 
 def test_settings_loads_all_four_groq_configurations(configuration_data):
