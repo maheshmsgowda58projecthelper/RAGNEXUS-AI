@@ -1,0 +1,35 @@
+name: Resume Neo4j AuraDB
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  resume-neo4j:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Check and resume Neo4j
+        env:
+          CLIENT_ID: ${{ secrets.CLIENT_ID }}
+          CLIENT_PWD: ${{ secrets.CLIENT_PWD }}
+          TENANT_ID: ${{ secrets.TENANT_ID }}
+          INSTANCE_NAME: ${{ vars.INSTANCE_NAME }}
+        run: python manage_instances.py
